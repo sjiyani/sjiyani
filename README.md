@@ -1,104 +1,179 @@
-<h1 align="center">Hey, I'm Shubham Jiyani 👋</h1>
+<!--
+  ┌──────────────────────────────────────────────────────────────────┐
+  │  If you're reading the source — yes, I comment my README too.    │
+  │  Old habits from code review don't die easily.                   │
+  └──────────────────────────────────────────────────────────────────┘
+-->
 
-<h3 align="center"><em>Yes, I read the documentation. No, it didn't help either.</em></h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0078D4&center=true&width=620&lines=Solution+Architect+%7C+Azure+Specialist;Data+Security+%26+Modernization+Engineer;I+draw+boxes+%26+arrows+%E2%80%94+and+call+it+%22design%22;Currently+explaining+why+prod+is+down...+again" alt="Typing SVG" />
-</p>
+```
+╔══════════════════════════════════════════════════════════════╗
+║  shubham@azure:~$ ssh production                             ║
+║  Authenticating via Zero Trust... (always, no exceptions)    ║
+║                                                              ║
+║  Welcome, Architect.                                         ║
+║  Uptime: 99.9%  |  Coffee: Critical  |  Tech Debt: Nominal   ║
+║                                                              ║
+║  shubham@azure:~$ _                                          ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sjiyani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=sjiyani&color=0078D4&style=flat-square&label=Profile+Views"/>
-</p>
+### Shubham Jiyani
 
----
+**`Solution Architect · Azure Specialist · Data Security · Modernisation`**
 
-## 🤔 What I Actually Do
+*"Security isn't a feature. It's the tax you pay for skipping threat modelling in Sprint 1."*
 
-> *Cloud Architect by day. Azure Cost Optimisation advocate by night (because someone keeps leaving resources running).*
+&nbsp;
 
-- 🏗️ **Solution Architect** — I draw boxes, add arrows, and charge per diagram
-- ☁️ **Azure Specialist** — Because someone has to actually read the Azure docs
-- 🔐 **Data Security** — I'm the reason your password policy has 14 requirements and expires every 30 days
-- 🔄 **Data Modernisation** — Making 20-year-old databases question their life choices
-- 📋 **Compliance Enthusiast** — GDPR, HIPAA, and other bedtime reading nobody asked for
+<a href="https://www.linkedin.com/in/shubham-jiyani/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+&nbsp;
+<a href="https://github.com/sjiyani"><img src="https://img.shields.io/badge/GitHub-sjiyani-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=sjiyani&color=0078D4&style=flat-square&label=Profile+Views" alt="Profile Views"/>
 
----
-
-## 🛠️ The Toolbox
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Microsoft_Fabric-742774?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-</p>
-
-### ☁️ Azure — My Natural Habitat
-
-| Area | What I Actually Touch |
-|---|---|
-| 🏛️ Landing Zones & Governance | CAF, Azure Policy, Management Groups |
-| 📊 Data Platform | Synapse Analytics, Microsoft Fabric, ADF |
-| 🔐 Security | Defender for Cloud, Entra ID, Key Vault, Purview |
-| 🌐 Networking | Private Endpoints, Hub-Spoke, ExpressRoute |
-| ⚙️ IaC | Terraform, Bicep (because clicking in the portal is not repeatable) |
-
-### 🔐 Data Security & Compliance
-
-- Zero Trust Architecture — *yes, even for that internal tool nobody uses*
-- Microsoft Purview — data catalog, sensitivity labels, DLP policies
-- Regulatory frameworks: GDPR, HIPAA, ISO 27001
-- Blast radius analysis *(yes, [I literally shipped a skill for this](https://github.com/github/awesome-copilot))*
-
-### 🔄 Data Modernisation
-
-- Legacy → Cloud migrations *(therapist not included)*
-- Lakehouse Architecture on Microsoft Fabric
-- Real-time streaming & analytics pipelines
-- Schema evolution — a fancy term for *"the schema changed, again"*
+</div>
 
 ---
 
-## 💻 Current Status
+## `$ cat /etc/shubham/whoami`
 
-```python
-while not coffee.empty():
-    architect_solution()
+```yaml
+name     : Shubham Jiyani
+title    : Solution Architect
+          # (the person who draws boxes and is later blamed for them)
 
-    if azure_bill > budget:
-        optimize()  # TODO: actually do this someday
+domains  :
+  - Azure Cloud Architecture     # landing zones, governance, CAF
+  - Data Security & Compliance   # Zero Trust, GDPR, HIPAA, ISO 27001
+  - Data Modernisation           # legacy → lakehouse, "it works in prod" TBD
+  - Solution Design              # whiteboard diagrams that survive first contact with reality
 
-    if client.says("can we just do it in Excel?"):
-        take_deep_breath()
+philosophy: >
+  The cloud is just someone else's hardware with better SLAs.
+  My job is making sure you actually read those SLAs.
 
-    push_to_prod()  # what could go wrong?
+status   : currently_explaining_why_prod_is_not_staging
 ```
 
 ---
 
-## 📊 GitHub Stats
+## `$ ls -la skills/`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sjiyani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjiyani&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+> *These don't show in GitHub stats — they live in production instead.*
+
+### ☁️ Cloud & Infrastructure
+
+| Skill | Proficiency |
+|---|---|
+| Azure Architecture (CAF / WAF) | `████████████` Expert |
+| Azure Networking (Hub-Spoke, Private Endpoints) | `████████████` Expert |
+| Infrastructure as Code (Terraform / Bicep) | `██████████░░` Advanced |
+| Azure Landing Zones & Governance | `██████████░░` Advanced |
+| AKS / Container Apps | `████████░░░░` Proficient |
+
+### 🔐 Data Security & Compliance
+
+| Skill | Proficiency |
+|---|---|
+| Zero Trust Architecture | `████████████` Expert |
+| Microsoft Purview (DLP, Sensitivity Labels) | `██████████░░` Advanced |
+| Defender for Cloud / Entra ID | `██████████░░` Advanced |
+| GDPR · HIPAA · ISO 27001 | `████████░░░░` Proficient |
+| Threat Modelling & Blast Radius Analysis | `████████░░░░` Proficient |
+
+### 📊 Data Modernisation
+
+| Skill | Proficiency |
+|---|---|
+| Microsoft Fabric / Synapse Analytics | `██████████░░` Advanced |
+| Azure Data Factory (ADF) | `██████████░░` Advanced |
+| Lakehouse Architecture | `████████░░░░` Proficient |
+| Real-time Streaming Pipelines | `████████░░░░` Proficient |
+
+### 🛠️ Development
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET%20%2F%20C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST%20%2F%20OpenAPI-009688?style=flat-square&logo=openapiinitiative&logoColor=white"/>
 </p>
 
 ---
 
-## 🧠 Fun Facts (all true, unfortunately)
+## `$ cat current_process.py`
 
-- 💬 I've said *"it depends"* more times than I've written `Hello World`
-- 🔁 My Terraform plans **always** need a second `apply`
-- 📚 I genuinely enjoy reading the Azure Well-Architected Framework — *seek help, I know*
-- 🐛 My favourite debugging technique: explain the problem to the coffee mug, find the answer halfway through
-- 🏆 I contributed a **data breach blast radius skill** to [github/awesome-copilot](https://github.com/github/awesome-copilot) — because security shouldn't be an afterthought
+```python
+class SolutionArchitect:
+    """
+    Translates business requirements into Azure diagrams.
+    Translates Azure diagrams into Terraform.
+    Translates Terraform errors into Stack Overflow searches.
+    """
+
+    def __init__(self):
+        self.coffee = float('inf')   # critical dependency
+        self.tech_debt = 0           # aspirational
+
+    def daily_loop(self):
+        while self.coffee > 0:
+            requirement = client.provide()            # arrives as PowerPoint slide
+            architecture = self.design(requirement)   # becomes 47-box Visio diagram
+            iac = self.write_terraform(architecture)  # plan looks fine
+
+            if "terraform apply" and plan != reality:
+                self.apply_again()                    # it always needs a second apply
+
+            if client.asks("can we just use Excel?"):
+                self.take_deep_breath()
+                self.reschedule_meeting()
+
+            self.deploy_to_prod()                     # what could go wrong
+            self.set_alert_thresholds()               # too high, as always
+            self.wait_for_3am_page()                  # it's tradition at this point
+```
 
 ---
 
-<p align="center">
-  <em>"The best architecture is the one that works in production.<br/>The second best is the one that looks great in the diagram."</em>
-</p>
+## `$ git log --oneline --philosophy`
+
+> Things I've learned the hard way so you don't have to:
+
+- **`a1b2c3`** `feat: Zero Trust isn't paranoia — it's engineering` · *"Trust nothing. Verify everything. Especially your own services."*
+- **`d4e5f6`** `fix: The blast radius of a breach grows proportional to the laziness of the initial design`
+- **`g7h8i9`** `docs: 'Just put it in the cloud' is not an architecture` · *it's a prayer*
+- **`j1k2l3`** `chore: Data modernisation is 20% technology, 80% convincing people the old way was worse`
+- **`m4n5o6`** `refactor: A diagram that needs explaining has already failed`
+- **`p7q8r9`** `perf: Compliance is cheaper before you ship than after you breach`
+
+---
+
+## `$ ls -la /open-source/contributions/`
+
+```
+-rw-r--r--  data-breach-blast-radius/   github/awesome-copilot ★31.4k
+            Pre-breach impact analysis skill — inventories sensitive data,
+            calculates blast radius scores, estimates regulatory fines (GDPR/CCPA/HIPAA),
+            and generates a hardening roadmap.
+            → https://github.com/github/awesome-copilot
+```
+
+---
+
+<div align="center">
+
+```
+╔════════════════════════════════════════════════════════════╗
+║  "The best architecture is the one that works in prod.    ║
+║   The second best is the one that survives first contact  ║
+║   with actual users."                                     ║
+║                                                           ║
+║   shubham@azure:~$ logout                                 ║
+╚════════════════════════════════════════════════════════════╝
+```
+
+</div>
